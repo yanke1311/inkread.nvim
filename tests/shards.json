@@ -1,0 +1,31 @@
+{
+  "cover": {
+    "plain": "<body><img src=\"test\"/></body>",
+    "shards": [
+      "EDA9984AA91A550691B5DDA3A316397F0P3QvZHkcMltG",
+      "72F93661ED8D693FE58D1778591FD6B5ZyBz+P9mIJilcG",
+      "B519225192A9C06A61ED8D26B7CEA5FEnRLz48L2JvZHk+"
+    ]
+  },
+  "txt": {
+    "plain": "渡口\r\n\n船靠岸了。\n远处响起一声汽笛。",
+    "shards": [
+      "A43A268564778C598507139A2A18EBF305rih5Y+jDhiK6Ig6WZ2g5bK45LqG44CCCu",
+      "7C484E3A5D78450E0BF9876ACCA3543Ai/nOWkQo5Tjei1t+S4OOWjsOaxveesm+OAgg"
+    ]
+  },
+  "very_short": {
+    "plain": "早",
+    "shards": [
+      "94A10DDD1E36CE3F268B8BE667B1989A0ep5p"
+    ]
+  },
+  "xhtml": {
+    "plain": "<html><head><title>不应显示</title></head><body><h1>山间&nbsp;清晨</h1><p>雾从<em>松林</em>散开。&#x2600;</p></body></html>",
+    "shards": [
+      "BB74FCF1C2F1F87AB2004CE59D5522230PGh0b8L+PGhlYWQ+PlPpdGxHRuS4jeWbmOaYvuekujwvdGl0bGU+PC9oZWFk",
+      "0B0EBA2F94972B4CE228D20DE4698725Pjxib2R5PjxoMT7lsbHpl7Qm6lJzcDvmuummmag8L2gxPjxwPIXbvuS7jjxlbT",
+      "838512BEEA615F779DB56478035A7F987mMD7mnpc8L2VtPuaVo+W8gOOAgiYjeDI2nbA7PC9wPjwvYm9keT4Ww2h0bWw+"
+    ]
+  }
+}

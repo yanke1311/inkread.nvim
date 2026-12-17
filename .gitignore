@@ -1,0 +1,24 @@
+# Local authorization and reading state
+.env
+.env.*
+credentials.json
+cookies.txt
+session.json
+inkread.json
+inkread.json.*
+inkread.*.json*
+*.pem
+*.key
+
+# Editor and test artifacts
+.DS_Store
+.idea/
+.vscode/
+.cache/
+.Cache/
+.nvim/
+*.log
+*.swp
+*.swo
+*~
+/doc/tags
